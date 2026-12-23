@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.tmp
+.claude/
+CLAUDE.local.md
+.tmp/

@@ -1,0 +1,28 @@
+{
+  "user_agent": "PriceTrendPersonal/1.0 (personal price tracker, 1 run per day)",
+  "min_net_grams": 100,
+  "shops": {
+    "gymstore": {
+      "name": "GymStore",
+      "platform": "sapo",
+      "base_url": "https://gymstore.vn",
+      "delay_seconds": 2,
+      "collections": ["whey-protein-isolate", "hydrolyzed-whey-protein", "creatine", "magnesium"]
+    },
+    "wheystore": {
+      "name": "WheyStore",
+      "platform": "shopify",
+      "base_url": "https://www.wheystore.vn",
+      "delay_seconds": 65
+    }
+  },
+  "type_overrides": {
+    "rule1-protein-1-98lbs": "hydrolyzed",
+    "rule1-protein-5lbs": "hydrolyzed",
+    "rule1-protein-10lbs": "hydrolyzed",
+    "beverly-hydro-professional-2kg": "hydrolyzed",
+    "applied-nutrition-clear-whey-protein-875g": "hydrolyzed",
+    "applied-nutrition-clear-whey-protein-425g": "hydrolyzed"
+  },
+  "exclude_handles": []
+}
